@@ -44,6 +44,7 @@ h1 { font-size: 2.8rem; margin-bottom: 1.2rem; line-height: 1.2; }
   background: transparent; border: none; color: var(--text-muted);
   padding: 0.5rem 0.9rem; border-radius: 25px; cursor: pointer; font-weight: 600; font-size: 0.75rem; transition: var(--transition);
 }
+.lang-btn:hover { color: var(--text); background: rgba(255,255,255,0.05); }
 .lang-btn.active { background: var(--primary); color: var(--bg); }
 
 /* Grid / List for content */
@@ -72,12 +73,23 @@ h1 { font-size: 2.8rem; margin-bottom: 1.2rem; line-height: 1.2; }
 .info-label { color: var(--text-muted); font-size: 0.95rem; }
 .info-value { font-weight: 600; font-size: 1.05rem; text-align: right; }
 .password-box { background: rgba(255,255,255,0.05); padding: 0.3rem 0.8rem; border-radius: 6px; letter-spacing: 1px; color: var(--accent); }
+.copyable { cursor: pointer; position: relative; transition: var(--transition); }
+.copyable:hover { color: var(--primary); }
+.copyable::after {
+  content: 'Click to copy'; position: absolute; bottom: 100%; right: 0;
+  background: var(--primary); color: var(--bg); font-size: 0.7rem;
+  padding: 0.2rem 0.5rem; border-radius: 4px; opacity: 0; pointer-events: none;
+  transition: var(--transition); transform: translateY(5px);
+  white-space: nowrap;
+}
+.copyable:hover::after { opacity: 1; transform: translateY(-5px); }
+.copyable.copied::after { content: 'Copied!'; background: #00b894; color: #fff; opacity: 1; transform: translateY(-5px); }
 
 /* Alert Box */
 .alert-box {
   background: rgba(197, 160, 89, 0.08); border-left: 4px solid var(--primary); padding: 1.5rem; border-radius: 12px; margin-top: 1.5rem;
 }
-.alert-box.danger { background: rgba(255, 118, 117, 0.08); border-left-color: var(--warning); }
+.alert-box.danger { background: rgba(255, 118, 117, 0.08); border-left-color: var(--warning); border-left-width: 6px; box-shadow: 0 0 20px rgba(255, 118, 117, 0.1); }
 .alert-title { color: var(--primary); font-weight: 700; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; }
 .alert-box.danger .alert-title { color: var(--warning); }
 
@@ -131,7 +143,8 @@ body[class*="lang-"] [lang="ja"] { display: none !important; }
 
 /* Animations */
 @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-.animate-in { animation: fadeIn 0.8s ease forwards; }
+.animate-in { opacity: 0; }
+.animate-in.visible { animation: fadeIn 0.8s ease forwards; }
 
 /* Responsive */
 @media (max-width: 600px) {

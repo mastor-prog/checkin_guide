@@ -22,6 +22,17 @@ function setLanguage(lang) {
   localStorage.setItem('preferred_lang', lang);
 }
 
+function copyToClipboard(text, el) {
+  navigator.clipboard.writeText(text).then(() => {
+    el.classList.add('copied');
+    setTimeout(() => {
+      el.classList.remove('copied');
+    }, 2000);
+  }).catch(err => {
+    console.error('Failed to copy: ', err);
+  });
+}
+
 // Initialize Observer for scroll animations (Enhancement)
 const observerOptions = {
   threshold: 0.1,
@@ -54,14 +65,13 @@ document.addEventListener('DOMContentLoaded', () => {
     else setLanguage('ja');
   }
 
-  // Start observing step cards (if needed, though now visible by default)
-  const cards = document.querySelectorAll('.card');
-  cards.forEach(card => {
-    // Ensure visible class is added for any smooth effects
-    observer.observe(card);
-    // Fallback: make sure it's visible if observer doesn't fire
+  // Start observing animated elements
+  const animatedElements = document.querySelectorAll('.animate-in');
+  animatedElements.forEach(el => {
+    observer.observe(el);
+    // Fallback to ensure visibility
     setTimeout(() => {
-        card.classList.add('visible');
-    }, 1000);
+      el.classList.add('visible');
+    }, 2000);
   });
 });
