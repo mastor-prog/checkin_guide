@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guest Guide | Formont Suminoe 101</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="lang-switch">
+    <button class="lang-btn active" data-lang="ja" onclick="setLanguage('ja')">JP</button>
+    <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">EN</button>
+    <button class="lang-btn" data-lang="zh-hans" onclick="setLanguage('zh-hans')">简</button>
+    <button class="lang-btn" data-lang="zh-hant" onclick="setLanguage('zh-hant')">繁</button>
+    <button class="lang-btn" data-lang="ko" onclick="setLanguage('ko')">KO</button>
+  </div>
+
+  <header>
+    <div class="container">
+      <span class="logo animate-in" style="animation-delay: 0.1s;">Formont Suminoe 101</span>
+      <h1 class="animate-in" style="animation-delay: 0.2s;">
+        <span lang="ja">ようこそ</span>
+        <span lang="en">Welcome</span>
+        <span lang="zh-hans">欢迎光临</span>
+        <span lang="zh-hant">歡迎光臨</span>
+        <span lang="ko">환영합니다</span>
+      </h1>
+      <p class="subtitle animate-in" style="animation-delay: 0.3s;">
+        <span lang="ja">快適なご滞在のために、以下の情報をご確認ください。</span>
+        <span lang="en">Please review the following information for a comfortable stay.</span>
+        <span lang="zh-hans">为了您住得舒适，请确认以下信息。</span>
+        <span lang="zh-hant">為了您住得舒適，請確認以下信息。</span>
+        <span lang="ko">편안한 숙박을 위해 다음 정보를 확인해 주시기 바랍니다.</span>
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="content-grid">
+
+      <!-- 1. Wi-Fi -->
+      <section class="card wifi-card animate-in" style="animation-delay: 0.4s;">
+        <div class="card-header">
+          <div class="card-icon">📶</div>
+          <h2 class="card-title">Free Wi-Fi</h2>
+        </div>
+        <div class="card-body">
+          <ul class="info-list">
+            <li class="info-item">
+              <span class="info-label">Network (SSID)</span>
+              <span class="info-value">Guest_Room101</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label" lang="ja">パスワード</span>
+              <span class="info-label" lang="en">Password</span>
+              <span class="info-label" lang="zh-hans">密码</span>
+              <span class="info-label" lang="zh-hant">密碼</span>
+              <span class="info-label" lang="ko">비밀번호</span>
+              <span class="info-value password-box">KohamaStay101</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 2. Basic Info -->
+      <section class="card animate-in" style="animation-delay: 0.5s;">
+        <div class="card-header">
+          <div class="card-icon">📍</div>
+          <h2 class="card-title">
+            <span lang="ja">基本情報</span>
+            <span lang="en">Basic Info</span>
+            <span lang="zh-hans">基本信息</span>
+            <span lang="zh-hant">基本信息</span>
+            <span lang="ko">기본 정보</span>
+          </h2>
+        </div>
+        <div class="card-body">
+          <ul class="info-list">
+            <li class="info-item">
+              <span class="info-label" lang="ja">住所</span>
+              <span class="info-label" lang="en">Address</span>
+              <span class="info-label" lang="zh-hans">地址</span>
+              <span class="info-label" lang="zh-hant">地址</span>
+              <span class="info-label" lang="ko">주소</span>
+              <div class="info-value">
+                <span lang="ja">大阪府大阪市住之江区粉浜３丁目７−２０<br>フォルモント住之江 101号室</span>
+                <span lang="en">3-7-20 Kohama, Suminoe-ku, Osaka City, Osaka<br>Formont Suminoe Room 101</span>
+                <span lang="zh-hans">大阪府大阪市住之江区粉浜３丁目７−２０<br>フォルモント住之江 101室</span>
+                <span lang="zh-hant">大阪府大阪市住之江區粉浜３丁目７−２０<br>フォルモント住之江 101室</span>
+                <span lang="ko">오사카부 오사카시 스미노에구 고하마 3-7-20<br>포르몬트 스미노에 101호</span>
+              </div>
+            </li>
+            <li class="info-item">
+              <span class="info-label" lang="ja">チェックイン</span>
+              <span class="info-label" lang="en">Check-in</span>
+              <span class="info-label" lang="zh-hans">入住</span>
+              <span class="info-label" lang="zh-hant">入住</span>
+              <span class="info-label" lang="ko">체크인</span>
+              <span class="info-value">15:00 - 20:00</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label" lang="ja">チェックアウト</span>
+              <span class="info-label" lang="en">Check-out</span>
+              <span class="info-label" lang="zh-hans">退房</span>
+              <span class="info-label" lang="zh-hant">退房</span>
+              <span class="info-label" lang="ko">체크アウト</span>
+              <span class="info-value" style="color: var(--primary);">~ 10:00</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 3. Entry Method -->
+      <section class="card animate-in" style="animation-delay: 0.6s;">
+        <div class="card-header">
+          <div class="card-icon">🔑</div>
+          <h2 class="card-title">
+            <span lang="ja">1. 入室方法</span>
+            <span lang="en">1. Entry Method</span>
+            <span lang="zh-hans">1. 入室方法</span>
+            <span lang="zh-hant">1. 入室方法</span>
+            <span lang="ko">1. 입실 방법</span>
+          </h2>
+        </div>
+        <div class="card-body">
+          <div class="timeline">
+            <!-- Step 1: Get Key -->
+            <div class="step">
+              <div class="step-marker"></div>
+              <h3 class="step-title">
+                <span lang="ja">鍵を取り出す</span>
+                <span lang="en">Get the Key</span>
+                <span lang="zh-hans">取出钥匙</span>
+                <span lang="zh-hant">取出鑰匙</span>
+                <span lang="ko">열쇠 꺼내기</span>
+              </h3>
+              <p lang="ja">建物外の<strong>キーボックス</strong>から鍵を取り出してください。<br>※暗証番号はメールをご確認ください。</p>
+              <p lang="en">Take out the key from the <strong>keybox</strong> outside the building.<br>*Check your email for the PIN code.</p>
+              <p lang="zh-hans">请从大楼外的<strong>钥匙盒</strong>中取出钥匙。<br>※密码请确认电子邮件。</p>
+              <p lang="zh-hant">請從大樓外的<strong>鑰匙盒</strong>中取出鑰匙。<br>※密碼請確認電子郵件。</p>
+              <p lang="ko">건물 밖 <strong>열쇠 보관함</strong>에서 열쇠를 꺼내주세요.<br>※비밀번호는 이메일을 확인해 주세요.</p>
+            </div>
+
+            <!-- Step 2: Unlock Building -->
+            <div class="step">
+              <div class="step-marker"></div>
+              <h3 class="step-title">
+                <span lang="ja">エントランスの解錠</span>
+                <span lang="en">Building Entrance</span>
+                <span lang="zh-hans">开启大门</span>
+                <span lang="zh-hant">開啟大門</span>
+                <span lang="ko">공동현관 해제</span>
+              </h3>
+              <p lang="ja">エントランスのパネルにある<strong>鍵穴</strong>に鍵を差し込み、回して解錠してください。</p>
+              <p lang="en">Insert the key into the <strong>keyhole</strong> on the entrance panel and turn to unlock.</p>
+              <p lang="zh-hans">将钥匙插入入口面板上的<strong>钥匙孔</strong>并转动以解锁。</p>
+              <p lang="zh-hant">將鑰匙插入入口面板上的<strong>鑰匙孔</strong>並轉動以解鎖。</p>
+              <p lang="ko">입구 패널의 <strong>열쇠 구멍</strong>에 열쇠를 넣고 돌려 해제해 주세요.</p>
+              <img src="assets/images/entrance_lock.png" alt="Entrance Lock" class="step-img">
+            </div>
+
+            <!-- Step 3: Enter Room -->
+            <div class="step">
+              <div class="step-marker"></div>
+              <h3 class="step-title">
+                <span lang="ja">お部屋(101)へ</span>
+                <span lang="en">Go to Room 101</span>
+                <span lang="zh-hans">前往 101 室</span>
+                <span lang="zh-hant">前往 101 室</span>
+                <span lang="ko">101호 입실</span>
+              </h3>
+              <p lang="ja">101号室のドアを同じ鍵で開けて入室してください。</p>
+              <p lang="en">Unlock the door of Room 101 and enter.</p>
+              <p lang="zh-hans">打开 101 室的门并进入。</p>
+              <p lang="zh-hant">打開 101 室的門並進入。</p>
+              <p lang="ko">101호 문을 열고 입실해 주세요.</p>
+            </div>
+          </div>
+
+          <!-- Secondary Option -->
+          <div class="alert-box" style="background: rgba(255,255,255,0.03); border-left-color: var(--text-muted); margin-top: 2rem;">
+            <span class="alert-title">
+              <span lang="ja">💡 室内から解錠する場合</span>
+              <span lang="en">💡 If someone is inside</span>
+              <span lang="zh-hans">💡 如果室内有人</span>
+              <span lang="zh-hant">💡 如果室內有人</span>
+              <span lang="ko">💡 실내에 사람이 있는 경우</span>
+            </span>
+            <p lang="ja" style="font-size: 0.9rem; margin-bottom: 0;">インターホンで「101」を呼び出し、室内から解錠してもらうことも可能です。</p>
+            <p lang="en" style="font-size: 0.9rem; margin-bottom: 0;">You can also call "101" at the intercom to be let in from inside.</p>
+            <p lang="zh-hans" style="font-size: 0.9rem; margin-bottom: 0;">您也可以通过对讲机呼叫 "101"，由室内人员为您开门。</p>
+            <p lang="zh-hant" style="font-size: 0.9rem; margin-bottom: 0;">您也可以通過對講機呼叫 "101"，由室內人員為您開門。</p>
+            <p lang="ko" style="font-size: 0.9rem; margin-bottom: 0;">인터폰으로 "101"호를 호출하여 실내에서 열어줄 수도 있습니다.</p>
+          </div>
+          
+          <div class="alert-box danger">
+            <span class="alert-title">
+              <span lang="ja">🌙 20時以降にご到着の方へ</span>
+              <span lang="en">🌙 Arriving after 20:00?</span>
+              <span lang="zh-hans">🌙 20:00后抵达的客人</span>
+              <span lang="zh-hant">🌙 20:00後抵達の客人</span>
+              <span lang="ko">🌙 20:00 이후 도착 시</span>
+            </span>
+            <p lang="ja" style="font-size: 0.9rem; margin-bottom: 0;">チェックインは原則<strong>20時まで</strong>です。20時以降に到着される場合は、近隣への<strong>騒音防止</strong>（私語厳禁・バッグを持ち上げて運ぶ等）に細心の注意を払ってください。</p>
+            <p lang="en" style="font-size: 0.9rem; margin-bottom: 0;">Check-in is in principle <strong>until 20:00</strong>. If arriving later, please keep noise to an absolute minimum: <strong>No talking outside</strong> and carry luggage to avoid rolling noise.</p>
+            <p lang="zh-hans" style="font-size: 0.9rem; margin-bottom: 0;">原则上办理入住截止至 <strong>20:00</strong>。如果晚于此时间抵达，请务必保持安静：<strong>室外严禁喧哗</strong>，请提起行李以避免噪音。</p>
+            <p lang="zh-hant" style="font-size: 0.9rem; margin-bottom: 0;">原則上辦理入住截止至 <strong>20:00</strong>。如果晚於此時間抵達，請務必保持安靜：<strong>室外嚴禁喧嘩</strong>，請提起行李以避免噪音。</p>
+            <p lang="ko" style="font-size: 0.9rem; margin-bottom: 0;">체크인은 원칙적으로 <strong>20시까지</strong>입니다. 20시 이후 도착 시 <strong>야외 대화 금지</strong> 및 캐리어를 들어서 운반하는 등 소음 방지에 각별히 주의해 주세요.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Tablet Check-in -->
+      <section class="card animate-in" style="animation-delay: 0.7s;">
+        <div class="card-header">
+          <div class="card-icon">📱</div>
+          <h2 class="card-title">
+            <span lang="ja">2. 室内での手続き（タブレット）</span>
+            <span lang="en">2. Tablet Check-in (In Room)</span>
+            <span lang="zh-hans">2. 室内平板办理入住</span>
+            <span lang="zh-hant">2. 室內平板辦理入住</span>
+            <span lang="ko">2. 실내 태블릿 체크인</span>
+          </h2>
+        </div>
+        <div class="card-body">
+          <p lang="ja">入室後、リビングにあるタブレット（maneKEY）で手続きを行ってください。</p>
+          <p lang="en">After entering, please use the tablet (maneKEY) in the living room to check in.</p>
+          <p lang="zh-hans">进入房间后，请使用客厅的平板电脑 (maneKEY) 办理入住手续。</p>
+          <p lang="zh-hant">進入房間後，請使用客廳的平板電腦 (maneKEY) 辦理入住手續。</p>
+          <p lang="ko">입실 후 거실에 있는 태블릿(maneKEY)으로 수속을 진행해 주세요.</p>
+
+          <div class="timeline">
+            <!-- Step 1 -->
+            <div class="step">
+              <div class="step-marker"></div>
+              <h3 class="step-title">
+                <span lang="ja">事前登録（到着前）</span>
+                <span lang="en">Pre-registration</span>
+                <span lang="zh-hans">提前注册</span>
+                <span lang="zh-hant">提前註冊</span>
+                <span lang="ko">사전 등록</span>
+              </h3>
+              <p lang="ja">到着前に、メールで届いたURLから宿泊者情報の入力をお願いします。当日の手続きがスムーズになります。</p>
+              <p lang="en">Please enter guest info via the URL in your email before arrival to speed up the process.</p>
+              <p lang="zh-hans">请在抵达前通过邮件中的网址输入住宿者信息。</p>
+              <p lang="zh-hant">請在抵達前通過郵件中的網址輸入住宿者信息。</p>
+              <p lang="ko">도착 전 이메일의 URL을 통해 숙박객 정보를 입력해 주세요.</p>
+              <img src="assets/images/step_01_prereg.jpg" alt="Pre-reg" class="step-img">
+            </div>
+
+            <!-- Step 2 -->
+            <div class="step">
+              <div class="step-marker"></div>
+              <h3 class="step-title">
+                <span lang="ja">画面を点灯する</span>
+                <span lang="en">Wake up screen</span>
+                <span lang="zh-hans">点亮屏幕</span>
+                <span lang="zh-hant">點亮屏幕</span>
+                <span lang="ko">화면 켜기</span>
+              </h3>
+              <p lang="ja">タブレットの画面が暗い場合は、端末左上の電源ボタンを軽く押してください。</p>
+              <p lang="en">If the screen is dark, press the power button on the top left of the tablet.</p>
+              <p lang="zh-hans">如果屏幕很暗，请按终端左上角的电源按钮。</p>
+              <p lang="zh-hant">如果屏幕很暗，請按終端左上角的電源按鈕。</p>
+              <p lang="ko">화면이 어두운 경우 태블릿 왼쪽 상단의 전원 버튼을 눌러주세요.</p>
+              <img src="assets/images/step_02_tablet.png" alt="Tablet" class="step-img">
+            </div>
+
+            <!-- Step 3 -->
+            <div class="step">
+              <div class="step-marker"></div>
+              <h3 class="step-title">
+                <span lang="ja">言語・チェックインを選択</span>
+                <span lang="en">Language & Check-in</span>
+                <span lang="zh-hans">选择语言与入住</span>
+                <span lang="zh-hant">選擇語言與入住</span>
+                <span lang="ko">언어 및 체크인 선택</span>
+              </h3>
+              <p lang="ja">ご希望の言語を選択し、「チェックイン」ボタンをタップします。</p>
+              <p lang="en">Select your language and tap the "Check-in" button.</p>
+              <p lang="zh-hans">选择语言并点击“入住”按钮。</p>
+              <p lang="zh-hant">選擇語言並點擊“入住”按鈕。</p>
+              <p lang="ko">언어를 선택한 후 '체크인' 버튼을 탭합니다.</p>
+              <img src="assets/images/step_03_language.jpg" alt="Lang" class="step-img">
+            </div>
+
+            <!-- Step 4 -->
+            <div class="step">
+              <div class="step-marker"></div>
+              <h3 class="step-title">
+                <span lang="ja">予約情報の照会</span>
+                <span lang="en">Find Reservation</span>
+                <span lang="zh-hans">查询预订</span>
+                <span lang="zh-hant">查詢預訂</span>
+                <span lang="ko">예약 조회</span>
+              </h3>
+              <p lang="ja">QRコードをかざすか、予約番号を入力して予約を呼び出します。</p>
+              <p lang="en">Scan your QR code or enter your booking number.</p>
+              <p lang="zh-hans">扫描二维码或输入预订号码。</p>
+              <p lang="zh-hant">掃描二維碼或輸入預訂號碼。</p>
+              <p lang="ko">QR 코드를 스캔하거나 예약 번호를 입력합니다.</p>
+              <img src="assets/images/step_06_booking.jpg" alt="Search" class="step-img">
+            </div>
+
+            <!-- Step 5 -->
+            <div class="step">
+              <div class="step-marker"></div>
+              <h3 class="step-title">
+                <span lang="ja">本人確認・完了</span>
+                <span lang="en">Verify & Complete</span>
+                <span lang="zh-hans">身份验证与完成</span>
+                <span lang="zh-hant">身份驗證與完成</span>
+                <span lang="ko">본인 확인 및 완료</span>
+              </h3>
+              <p lang="ja">指示に従い顔写真（海外の方はパスポートも）を撮影すれば完了です。</p>
+              <p lang="en">Take a face photo (and passport for foreign guests) to complete.</p>
+              <p lang="zh-hans">拍摄面部照片（海外客人需拍护照）即可完成。</p>
+              <p lang="zh-hant">拍攝面部照片（海外客人需拍護照）即可完成。</p>
+              <p lang="ko">얼굴 사진(해외 고객은 여권 포함)을 촬영하면 완료됩니다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. House Rules -->
+      <section class="card animate-in" style="animation-delay: 0.8s;">
+        <div class="card-header">
+          <div class="card-icon">⚠️</div>
+          <h2 class="card-title">
+            <span lang="ja">ハウスルール</span>
+            <span lang="en">House Rules</span>
+            <span lang="zh-hans">房屋守则</span>
+            <span lang="zh-hant">房屋守則</span>
+            <span lang="ko">숙소 규칙</span>
+          </h2>
+        </div>
+        <div class="card-body">
+          <ul class="rule-list">
+            <li>
+              <div class="rule-icon">🚭</div>
+              <div class="rule-text">
+                <strong lang="ja">完全禁煙</strong>
+                <strong lang="en">No Smoking</strong>
+                <strong lang="zh-hans">严禁吸烟</strong>
+                <strong lang="zh-hant">嚴禁吸煙</strong>
+                <strong lang="ko">절대 금연</strong>
+                <p lang="ja">室内・バルコニー・共用部はすべて禁煙です。</p>
+                <p lang="en">NO SMOKING in the room, balcony, or common areas.</p>
+                <p lang="zh-hans">室内、阳台及公共区域严禁吸烟。</p>
+                <p lang="zh-hant">室內、陽台及公共區域嚴禁吸煙。</p>
+                <p lang="ko">실내, 발코니, 공용 공간은 모두 금연입니다.</p>
+              </div>
+            </li>
+            <li>
+              <div class="rule-icon">👞</div>
+              <div class="rule-text">
+                <strong lang="ja">土足厳禁</strong>
+                <strong lang="en">No Shoes Inside</strong>
+                <strong lang="zh-hans">禁止穿鞋</strong>
+                <strong lang="zh-hant">禁止穿鞋</strong>
+                <strong lang="ko">신발 착용 금지</strong>
+                <p lang="ja">室内では玄関で靴を脱いでください。</p>
+                <p lang="en">Please take off your shoes at the entrance.</p>
+                <p lang="zh-hans">请在入口处脱鞋。</p>
+                <p lang="zh-hant">請在入口處脫鞋。</p>
+                <p lang="ko">현관에서 신발을 벗어주세요.</p>
+              </div>
+            </li>
+            <li>
+              <div class="rule-icon">🔇</div>
+              <div class="rule-text">
+                <strong lang="ja">夜間はお静かに (20:00~)</strong>
+                <strong lang="en">Quiet Hours (20:00~)</strong>
+                <strong lang="zh-hans">夜间保持安静</strong>
+                <strong lang="zh-hant">夜間保持安靜</strong>
+                <strong lang="ko">야간 정숙</strong>
+                <p lang="ja">パーティーや大声での会話はお控えください。</p>
+                <p lang="en">No parties or loud conversations after 8:00 PM.</p>
+                <p lang="zh-hans">20:00 以后请保持安静。请避免聚会或大声交談。</p>
+                <p lang="zh-hant">20:00 以後請保持安靜。請避免聚會或大聲交談。</p>
+                <p lang="ko">오후 8시 이후에는 정숙해 주세요. 파티 금지.</p>
+              </div>
+            </li>
+            <li>
+              <div class="rule-icon">🗑️</div>
+              <div class="rule-text">
+                <strong lang="ja">ゴミの捨て方</strong>
+                <strong lang="en">Garbage</strong>
+                <strong lang="zh-hans">垃圾处理</strong>
+                <strong lang="zh-hant">垃圾處理</strong>
+                <strong lang="ko">쓰레기 처리</strong>
+                <p lang="ja">建物前のゴミ収集ボックスへ捨ててください（日曜除く）。</p>
+                <p lang="en">Please use the garbage box in front of the building (Except Sunday).</p>
+                <p lang="zh-hans">请放入大楼前的垃圾箱（周日除外）。</p>
+                <p lang="zh-hant">請放入大樓前的垃圾箱（週日除外）。</p>
+                <p lang="ko">건물 앞 쓰레기 수거함을 이용해 주세요 (일요일 제외).</p>
+              </div>
+            </li>
+            <li>
+              <div class="rule-icon">🍳</div>
+              <div class="rule-text">
+                <strong lang="ja">キッチン・片付け</strong>
+                <strong lang="en">Kitchen & Cleanup</strong>
+                <strong lang="zh-hans">厨房清理</strong>
+                <strong lang="zh-hant">廚房清理</strong>
+                <strong lang="ko">주방 정리</strong>
+                <p lang="ja">使用後の食器は軽く洗い、シンクに置いてください。</p>
+                <p lang="en">Please rinse used dishes and leave them on the sink.</p>
+                <p lang="zh-hans">请将用过的餐具冲洗后放在水槽中。</p>
+                <p lang="zh-hant">請將用過的餐具沖洗後放在水槽中。</p>
+                <p lang="ko">사용한 식기는 가볍게 헹궈 싱크대에 놓아주세요.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. Check-out -->
+      <section class="card animate-in" style="animation-delay: 0.9s; border: 1px solid var(--primary);">
+        <div class="card-header">
+          <div class="card-icon">🚪</div>
+          <h2 class="card-title">
+            <span lang="ja">チェックアウト（10:00まで）</span>
+            <span lang="en">Check-out (by 10:00)</span>
+            <span lang="zh-hans">退房 (10:00前)</span>
+            <span lang="zh-hant">退房 (10:00前)</span>
+            <span lang="ko">체크아웃 (10:00까지)</span>
+          </h2>
+        </div>
+        <div class="card-body">
+          <p lang="ja">退室前に以下の確認をお願いします：</p>
+          <p lang="en">Before leaving, please check:</p>
+          <p lang="zh-hans">退房前请确认以下事项：</p>
+          <p lang="zh-hant">退房前請確認以下事項：</p>
+          <p lang="ko">퇴실 전 확인해 주세요:</p>
+
+          <ul class="rule-list">
+            <li>✅ <span lang="ja">忘れ物はないか</span><span lang="en">No lost items?</span><span lang="zh-hans">没有遗留物品？</span><span lang="zh-hant">沒有遺留物品？</span><span lang="ko">분실물 확인</span></li>
+            <li>✅ <span lang="ja">エアコン・照明・給湯器はOFFか</span><span lang="en">AC, lights, heater OFF?</span><span lang="zh-hans">空调/灯/热水器关闭？</span><span lang="zh-hant">空調/燈/熱水器關閉？</span><span lang="ko">에어컨/전등/온수기 끄기</span></li>
+            <li>✅ <span lang="ja">鍵をキーボックスに戻し、番号を崩したか</span><span lang="en">Key returned & numbers shuffled?</span><span lang="zh-hans">钥匙放回并打乱密码？</span><span lang="zh-hant">鑰匙放回並打亂密碼？</span><span lang="ko">열쇠 반납 및 번호 섞기</span></li>
+            <li>
+              <div style="margin-top: 1rem;">
+                <strong lang="ja">室内のタブレットで「チェックアウト」を完了したか</strong>
+                <strong lang="en">Did you complete "Check-out" on the tablet?</strong>
+                <strong lang="zh-hans">在平板电脑上完成了“退房”？</strong>
+                <strong lang="zh-hant">在平板電腦上完成了“退房”？</strong>
+                <strong lang="ko">태블릿에서 "체크아웃"을 완료했나요?</strong>
+                <img src="assets/images/step_07_checkout.jpg" alt="Checkout" class="step-img">
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p lang="ja">大阪での滞在が素晴らしいものになりますように！</p>
+      <p lang="en">Have a wonderful stay in Osaka!</p>
+      <p lang="zh-hans">祝您在大阪度过美好的时光！</p>
+      <p lang="zh-hant">祝您在大阪度過美好的時光！</p>
+      <p lang="ko">오사카에서 즐거운 시간 되시길 바랍니다!</p>
+      <p style="margin-top: 1rem; opacity: 0.5; font-size: 0.8rem;">&copy; 2026 Formont Suminoe 101. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
